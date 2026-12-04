@@ -58,8 +58,7 @@
 <span class=normal><a href=#__codelineno-1-33>33</a></span>
 <span class=normal><a href=#__codelineno-1-34>34</a></span>
 <span class=normal><a href=#__codelineno-1-35>35</a></span>
-<span class=normal><a href=#__codelineno-1-36>36</a></span>
-<span class=normal><a href=#__codelineno-1-37>37</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-1-1 name=__codelineno-1-1></a><span class=nt>apiVersion</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">ceph.rook.io/v1</span>
+<span class=normal><a href=#__codelineno-1-36>36</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-1-1 name=__codelineno-1-1></a><span class=nt>apiVersion</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">ceph.rook.io/v1</span>
 <a id=__codelineno-1-2 name=__codelineno-1-2></a><span class=nt>kind</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">CephObjectStore</span>
 <a id=__codelineno-1-3 name=__codelineno-1-3></a><span class=nt>metadata</span><span class=p>:</span>
 <a id=__codelineno-1-4 name=__codelineno-1-4></a><span class=w>  </span><span class=nt>name</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">my-store</span>
@@ -81,21 +80,20 @@
 <a id=__codelineno-1-20 name=__codelineno-1-20></a><span class=w>        </span><span class="p p-Indicator">-</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">member</span>
 <a id=__codelineno-1-21 name=__codelineno-1-21></a><span class=w>        </span><span class="p p-Indicator">-</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">service</span>
 <a id=__codelineno-1-22 name=__codelineno-1-22></a><span class=w>      </span><span class=nt>implicitTenants</span><span class=p>:</span><span class=w> </span><span class=s>"swift"</span>
-<a id=__codelineno-1-23 name=__codelineno-1-23></a><span class=w>      </span><span class=nt>revocationInterval</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">1200</span>
-<a id=__codelineno-1-24 name=__codelineno-1-24></a><span class=w>      </span><span class=nt>serviceUserSecretName</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">usersecret</span>
-<a id=__codelineno-1-25 name=__codelineno-1-25></a><span class=w>      </span><span class=nt>tokenCacheSize</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
-<a id=__codelineno-1-26 name=__codelineno-1-26></a><span class=w>      </span><span class=nt>url</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">https://keystone.rook-ceph.svc/</span>
-<a id=__codelineno-1-27 name=__codelineno-1-27></a><span class=w>  </span><span class=nt>protocols</span><span class=p>:</span>
-<a id=__codelineno-1-28 name=__codelineno-1-28></a><span class=w>    </span><span class=nt>swift</span><span class=p>:</span>
-<a id=__codelineno-1-29 name=__codelineno-1-29></a><span class=w>      </span><span class=nt>accountInUrl</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<a id=__codelineno-1-30 name=__codelineno-1-30></a><span class=w>      </span><span class=nt>urlPrefix</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">swift</span>
-<a id=__codelineno-1-31 name=__codelineno-1-31></a><span class=w>    </span><span class=c1># note that s3 is enabled by default if protocols.s3.enabled is not explicitly set to false</span>
-<a id=__codelineno-1-32 name=__codelineno-1-32></a><span class=w>  </span><span class=nt>preservePoolsOnDelete</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<a id=__codelineno-1-33 name=__codelineno-1-33></a><span class=w>  </span><span class=nt>gateway</span><span class=p>:</span>
-<a id=__codelineno-1-34 name=__codelineno-1-34></a><span class=w>    </span><span class=nt>sslCertificateRef</span><span class=p>:</span>
-<a id=__codelineno-1-35 name=__codelineno-1-35></a><span class=w>    </span><span class=nt>port</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">80</span>
-<a id=__codelineno-1-36 name=__codelineno-1-36></a><span class=w>    </span><span class=c1># securePort: 443</span>
-<a id=__codelineno-1-37 name=__codelineno-1-37></a><span class=w>    </span><span class=nt>instances</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">1</span>
+<a id=__codelineno-1-23 name=__codelineno-1-23></a><span class=w>      </span><span class=nt>serviceUserSecretName</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">usersecret</span>
+<a id=__codelineno-1-24 name=__codelineno-1-24></a><span class=w>      </span><span class=nt>tokenCacheSize</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<a id=__codelineno-1-25 name=__codelineno-1-25></a><span class=w>      </span><span class=nt>url</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">https://keystone.rook-ceph.svc/</span>
+<a id=__codelineno-1-26 name=__codelineno-1-26></a><span class=w>  </span><span class=nt>protocols</span><span class=p>:</span>
+<a id=__codelineno-1-27 name=__codelineno-1-27></a><span class=w>    </span><span class=nt>swift</span><span class=p>:</span>
+<a id=__codelineno-1-28 name=__codelineno-1-28></a><span class=w>      </span><span class=nt>accountInUrl</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<a id=__codelineno-1-29 name=__codelineno-1-29></a><span class=w>      </span><span class=nt>urlPrefix</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">swift</span>
+<a id=__codelineno-1-30 name=__codelineno-1-30></a><span class=w>    </span><span class=c1># note that s3 is enabled by default if protocols.s3.enabled is not explicitly set to false</span>
+<a id=__codelineno-1-31 name=__codelineno-1-31></a><span class=w>  </span><span class=nt>preservePoolsOnDelete</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<a id=__codelineno-1-32 name=__codelineno-1-32></a><span class=w>  </span><span class=nt>gateway</span><span class=p>:</span>
+<a id=__codelineno-1-33 name=__codelineno-1-33></a><span class=w>    </span><span class=nt>sslCertificateRef</span><span class=p>:</span>
+<a id=__codelineno-1-34 name=__codelineno-1-34></a><span class=w>    </span><span class=nt>port</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">80</span>
+<a id=__codelineno-1-35 name=__codelineno-1-35></a><span class=w>    </span><span class=c1># securePort: 443</span>
+<a id=__codelineno-1-36 name=__codelineno-1-36></a><span class=w>    </span><span class=nt>instances</span><span class=p>:</span><span class=w> </span><span class="l l-Scalar l-Scalar-Plain">1</span>
 </code></pre></div></td></tr></table></div> <p>After the <code>CephObjectStore</code> is created, the Rook operator will create all the pools and other resources necessary to start the service. This may take a minute to complete.</p> <div class=highlight><table class=highlighttable><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-2-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-2-1 name=__codelineno-2-1></a><span class=go>kubectl create -f object.yaml</span>
 </code></pre></div></td></tr></table></div> <p>The start of the RGW pod(s) confirms that the object store is configured.</p> <div class=highlight><table class=highlighttable><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-3-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-3-1 name=__codelineno-3-1></a><span class=go>kubectl -n rook-ceph get pod -l app=rook-ceph-rgw</span>
 </code></pre></div></td></tr></table></div> <p>The swift service endpoint in OpenStack/Keystone must be created, in order to use the object store in Swift using for example the <a href=https://docs.openstack.org/python-openstackclient/latest/ >OpenStack CLI</a>. The endpoint url should be set to the service endpoint of the created rgw instance.</p> <div class=highlight><table class=highlighttable><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-4-1>1</a></span>
