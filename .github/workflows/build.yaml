@@ -50,6 +50,7 @@ jobs:
           make publish
 
       - name: Set up tmate session for debugging
-        if: failure()
+        # manual runs only: on push/schedule runs nobody attaches and the job hangs until the timeout
+        if: failure() && github.event_name == 'workflow_dispatch'
         uses: mxschmitt/action-tmate@v3
         timeout-minutes: 30

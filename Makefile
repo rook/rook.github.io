@@ -1,7 +1,7 @@
 .PHONY: help run build publish
 
 # https://pages.github.com/versions/
-JEKYLL_DOCKER_IMAGE ?= docker.io/library/ruby:3.1
+JEKYLL_DOCKER_IMAGE ?= docker.io/library/ruby:3.3
 
 # Gems go to vendor/bundle (gitignored, excluded from the site). Runs as the calling user so files stay theirs.
 JEKYLL_DOCKER_RUN = docker run --rm -i \
